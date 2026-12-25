@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#050505" />
+  <title>Shivam Mishra — Java Full Stack Engineer</title>
+  <meta name="description" content="Portfolio of Shivam Mishra, Java Full Stack Engineer specializing in Spring Boot, Microservices, Angular and cloud-native platforms." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
+  <!-- Three.js CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════ PRELOADER ═══════════════════════════════════════ -->
+  <div id="preloader">
+    <div class="preloader-content">
+      <div class="preloader-title">
+        <span class="preloader-name">Shivam</span><span class="text-gradient">.dev</span>
+      </div>
+      <div class="preloader-bar">
+        <div class="preloader-bar-fill"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════ CUSTOM CURSOR ═══════════════════════════════════════ -->
+  <div id="custom-cursor" class="cursor-wrapper">
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+  </div>
+
+  <!-- ═══════════════════════════════════════ NAVBAR ═══════════════════════════════════════ -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo" id="nav-logo-link">
+        <span class="nav-logo-s">S</span><span class="text-gradient">M</span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <div class="nav-links-desktop">
+        <a href="#about" class="nav-link" data-section="about">About</a>
+        <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+        <a href="#experience" class="nav-link" data-section="experience">Experience</a>
+        <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+        <a href="#education" class="nav-link" data-section="education">Education</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+        <a href="resume.pdf" download class="nav-resume-btn">
+          <i data-lucide="download" style="width:14px;height:14px;"></i>
+          Resume
+        </a>
+      </div>
+
+      <!-- Mobile Toggle -->
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
+        <i data-lucide="menu" id="menu-icon"></i>
+        <i data-lucide="x" id="close-icon" style="display:none;"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu hidden" role="dialog" aria-label="Main menu">
+      <a href="#about" class="mobile-link" data-section="about">About</a>
+      <a href="#skills" class="mobile-link" data-section="skills">Skills</a>
+      <a href="#experience" class="mobile-link" data-section="experience">Experience</a>
+      <a href="#projects" class="mobile-link" data-section="projects">Projects</a>
+      <a href="#education" class="mobile-link" data-section="education">Education</a>
+      <a href="#contact" class="mobile-link" data-section="contact">Contact</a>
+      <a href="resume.pdf" download class="mobile-resume-btn">
+        <i data-lucide="download" style="width:16px;height:16px;"></i>
+        Download Resume
+      </a>
+    </div>
+  </nav>
+
+  <!-- Mobile backdrop -->
+  <div id="mobile-backdrop" class="mobile-backdrop hidden"></div>
+
+  <!-- ═══════════════════════════════════════ AUDIO PLAYER ═══════════════════════════════════════ -->
+  <button id="audio-toggle" class="audio-toggle" title="Play Music" aria-label="Toggle background music">
+    <i data-lucide="volume-x" id="audio-icon-off"></i>
+    <i data-lucide="volume-2" id="audio-icon-on" style="display:none;"></i>
+  </button>
+
+  <!-- ═══════════════════════════════════════ MAIN CONTENT ═══════════════════════════════════════ -->
+  <main class="main-content">
+
+    <!-- ─── HERO ─── -->
+    <section id="hero" class="hero-section">
+      <div id="three-bg" class="three-bg">
+        <div class="three-overlay"></div>
+      </div>
+
+      <div class="hero-content anim-fade-up" data-anim="hero">
+        <p class="hero-greeting">Hello, I'm</p>
+        <h1 class="hero-title">
+          <span class="text-gradient">Shivam Mishra</span>
+        </h1>
+        <div class="hero-subtitle-wrapper">
+          <p class="hero-subtitle">
+            <span id="typewriter"></span><span class="cursor-blink"></span>
+          </p>
+        </div>
+        <div class="hero-ctas">
+          <a href="#projects" class="btn btn-primary" data-section="projects">
+            <i data-lucide="folder-open" style="width:16px;height:16px;"></i>
+            View Projects
+          </a>
+          <a href="#contact" class="btn btn-ghost" data-section="contact">
+            <i data-lucide="mail" style="width:16px;height:16px;"></i>
+            Get in Touch
+          </a>
+        </div>
+      </div>
+
+      <div class="scroll-indicator anim-fade-in" data-anim="scroll" style="animation-delay:2s;">
+        <span class="scroll-text">Scroll</span>
+        <div class="scroll-chevron">
+          <i data-lucide="chevron-down"></i>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── ABOUT ─── -->
+    <section id="about" class="about-section">
+      <div class="container">
+        <div class="about-inner anim-section" data-anim="about">
+          <h2 class="section-title">
+            Building <span class="text-gradient">Scalable</span> Solutions
+          </h2>
+          <div class="about-text" id="about-text">
+            <!-- Words injected by JS for staggered animation -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── SKILLS ─── -->
+    <section id="skills" class="skills-section">
+      <div class="skills-glow"></div>
+      <div class="container relative-z">
+        <div class="anim-section" data-anim="skills-header">
+          <h2 class="section-title">
+            Technical <span class="text-gradient">Arsenal</span>
+          </h2>
+          <p class="section-subtitle">Tools and technologies I use to build world-class applications.</p>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <!-- Generated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── EXPERIENCE ─── -->
+    <section id="experience" class="experience-section">
+      <div class="container container-narrow">
+        <div class="anim-section" data-anim="exp-header">
+          <h2 class="section-title">
+            Professional <span class="text-gradient">Journey</span>
+          </h2>
+          <p class="section-subtitle">Building enterprise-grade SaaS products.</p>
+        </div>
+
+        <div class="timeline" id="timeline">
+          <!-- Generated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── PROJECTS ─── -->
+    <section id="projects" class="projects-section">
+      <div class="container">
+        <div class="anim-section" data-anim="proj-header">
+          <h2 class="section-title">
+            Featured <span class="text-gradient">Projects</span>
+          </h2>
+          <p class="section-subtitle">Enterprise solutions designed for scale and performance.</p>
+        </div>
+
+        <div class="projects-masonry" id="projects-grid">
+          <!-- Generated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── EDUCATION ─── -->
+    <section id="education" class="education-section">
+      <div class="container">
+        <div class="anim-section" data-anim="edu-header">
+          <h2 class="section-title">
+            Academic <span class="text-gradient">Background</span>
+          </h2>
+          <p class="section-subtitle">A foundation in computer applications from Gujarat Technology University.</p>
+        </div>
+
+        <div class="education-grid" id="education-grid">
+          <!-- Generated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── CONTACT ─── -->
+    <section id="contact" class="contact-section">
+      <div class="contact-glow"></div>
+      <div class="container container-narrow relative-z contact-center">
+        <div class="anim-section" data-anim="contact-header">
+          <h2 class="section-title section-title-sm">
+            Let's <span class="text-gradient">Connect</span>
+          </h2>
+          <p class="section-subtitle section-subtitle-sm">Open for new opportunities and collaborations.</p>
+        </div>
+
+        <div class="contact-card glass anim-section" data-anim="contact-card">
+          <div class="contact-links">
+            <a href="mailto:shivam.mishra7733@gmail.com" class="contact-link-item">
+              <div class="contact-icon-wrapper">
+                <i data-lucide="mail" class="contact-icon"></i>
+              </div>
+              <span class="contact-label">Email</span>
+              <span class="contact-value">shivam.mishra7733@gmail.com</span>
+            </a>
+            <a href="tel:+919879738903" class="contact-link-item">
+              <div class="contact-icon-wrapper">
+                <i data-lucide="phone" class="contact-icon"></i>
+              </div>
+              <span class="contact-label">Phone</span>
+              <span class="contact-value">+91 98797 38903</span>
+            </a>
+            <a href="https://linkedin.com/in/shivam-mishra-11a317108" target="_blank" rel="noopener noreferrer" class="contact-link-item">
+              <div class="contact-icon-wrapper">
+                <svg class="contact-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </div>
+              <span class="contact-label">LinkedIn</span>
+              <span class="contact-value">shivam-mishra-11a317108</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════ BACK TO TOP ═══════════════════════════════════════ -->
+  <button id="back-to-top" class="back-to-top hidden" aria-label="Back to top">
+    <i data-lucide="arrow-up"></i>
+  </button>
+
+  <!-- ═══════════════════════════════════════ FOOTER ═══════════════════════════════════════ -->
+  <footer class="footer">
+    <p>&copy; <span id="footer-year"></span> Shivam Mishra. Crafted with <i data-lucide="heart" style="width:14px;height:14px;display:inline;vertical-align:-2px;color:#bc13fe;"></i> and code.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
