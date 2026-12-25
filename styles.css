@@ -175,7 +175,7 @@ button{border:none;background:none;cursor:pointer;font-family:inherit;color:inhe
 .about-section{padding:5rem 0;display:flex;align-items:center}
 @media(min-width:768px){.about-section{padding:6rem 0}}
 .about-inner{max-width:56rem;margin:0 auto;text-align:center}
-.about-text{font-size:clamp(1rem,2vw,1.35rem);color:rgba(209,213,219,1);line-height:1.75;font-weight:300;display:flex;flex-wrap:wrap;justify-content:center;gap:.3rem .45rem}
+.about-text{font-size:clamp(1rem,2vw,1.30rem);color:rgba(209,213,219,1);line-height:1.75;font-weight:300;display:flex;flex-wrap:wrap;justify-content:center;gap:.3rem .45rem}
 .about-word{display:inline-block;opacity:0;transform:translateY(20px);filter:blur(8px);transition:all .5s cubic-bezier(.5,1,.89,1)}
 .about-word.visible{opacity:1;transform:translateY(0);filter:blur(0)}
 
